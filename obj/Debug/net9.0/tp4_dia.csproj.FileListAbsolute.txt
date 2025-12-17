@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\tp4_dia\bin\Debug\net9.0\tp4_dia.exe
+C:\Users\User\Desktop\tp4_dia\bin\Debug\net9.0\tp4_dia.deps.json
+C:\Users\User\Desktop\tp4_dia\bin\Debug\net9.0\tp4_dia.runtimeconfig.json
+C:\Users\User\Desktop\tp4_dia\bin\Debug\net9.0\tp4_dia.dll
+C:\Users\User\Desktop\tp4_dia\bin\Debug\net9.0\tp4_dia.pdb
+C:\Users\User\Desktop\tp4_dia\obj\Debug\net9.0\tp4_dia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\tp4_dia\obj\Debug\net9.0\tp4_dia.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\tp4_dia\obj\Debug\net9.0\tp4_dia.AssemblyInfo.cs
+C:\Users\User\Desktop\tp4_dia\obj\Debug\net9.0\tp4_dia.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\tp4_dia\obj\Debug\net9.0\tp4_dia.dll
+C:\Users\User\Desktop\tp4_dia\obj\Debug\net9.0\refint\tp4_dia.dll
+C:\Users\User\Desktop\tp4_dia\obj\Debug\net9.0\tp4_dia.pdb
+C:\Users\User\Desktop\tp4_dia\obj\Debug\net9.0\tp4_dia.genruntimeconfig.cache
+C:\Users\User\Desktop\tp4_dia\obj\Debug\net9.0\ref\tp4_dia.dll
